@@ -3,21 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VarianAI – Your AI teammate for Real Estate Operations</title>
-  <meta name="description"
-        content="Varian automates your entire leasing process – from listing to lease signing. Fill vacancies 7× faster with AI-powered tenant screening, automated marketing, and digital lease management.">
-  <meta name="keywords"
-        content="Varian, property management AI, automated leasing, vacancy filling, rental property automation, tenant screening AI">
-  <meta property="og:title" content="Varian – Fill Vacancies in Hours, Not Weeks">
-  <meta property="og:description" content="Varian automates your entire leasing process – from listing to lease signing. Fill vacancies 7× faster with AI-powered automation.">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
+  <!-- Primary Meta Tags -->
+<title>VarianAI – Your AI Teammate for Leasing Operations</title>
+<meta name="title" content="Varian – Your AI Teammate for Leasing Operations">
+<meta name="description" content="AI agents that autonomously handle property listings, tenant screening, tour scheduling, and lease signing — completely hands-free. Fill vacancies 7× faster with VarianAI.">
+<meta name="keywords" content="VarianAI, real estate AI, automated leasing, property management automation, tenant screening AI, leasing operations, AI for landlords, real estate workflow automation">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://varianai.com/">
+<meta property="og:title" content="Varian – Your AI Teammate for Leasing Operations">
+<meta property="og:description" content="AI agents that autonomously handle property listings, tenant screening, tour scheduling, and lease signing — completely hands-free. Fill vacancies 7× faster with VarianAI.">
+<meta property="og:image" content="https://qxikapaxhmoiouxagyly.supabase.co/storage/v1/object/public/varianai_assets/varian_social_preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="VarianAI">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Varian – Your AI Teammate for Leasing Operations">
+<meta name="twitter:description" content="AI agents that autonomously handle property listings, tenant screening, tour scheduling, and lease signing — completely hands-free.">
+<meta name="twitter:image" content="https://qxikapaxhmoiouxagyly.supabase.co/storage/v1/object/public/varianai_assets/varian_social_preview.png">
+<meta name="twitter:image:alt" content="VarianAI – AI Teammate for Leasing Operations">
+
+<!-- Optional Favicon -->
+<link rel="icon" type="image/png" href="/favicon.png">
+
 
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{
       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-      /* background:linear-gradient(135deg,#0d0b26 0%,#20184a 50%,#3a1d7a 100%); */
       background: linear-gradient(135deg, #0f0f23 0%, #1a1a3a 50%, #2d1b69 100%);
       color:#fff;
       height:100vh;
@@ -61,7 +77,6 @@
       display:flex;
       align-items:center;
       justify-content:center;
-      /* padding:120px 20px 60px; */
       padding-top: 80px;
       min-height:100vh;
     }
@@ -111,7 +126,6 @@
       display:flex;
       justify-content:center;
       align-items: center;
-      /* height:100%; */
     }
     .phone{
       width:300px;height:600px;
@@ -158,15 +172,14 @@
     }
 
     .app-title{font-weight:700;
-      /* color:#111827; */
       color: #212529;
       font-size:18px;}
 
     .demo-content{
       padding:20px;
-      /* overflow-y:auto; */
       height: calc(100% - 104px);
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .property-upload{
@@ -197,27 +210,14 @@
       text-shadow:0 1px 3px rgba(0,0,0,.6);
     }
 
-    .property-image:nth-child(1) {
-            background-image: url('https://video-hosting-img2cal.web.app/2br-living.png');
-        }
-
-        .property-image:nth-child(2) {
-            background-image: url('https://video-hosting-img2cal.web.app/2br-kitchen.png');
-        }
-
-        .property-image:nth-child(3) {
-            background-image: url('https://video-hosting-img2cal.web.app/2br-dining.png');
-        }
-
-        .property-image:nth-child(4) {
-            background-image: url('https://video-hosting-img2cal.web.app/2br-bath.png');
-        }
-
+    .property-image:nth-child(1) { background-image: url('https://video-hosting-img2cal.web.app/2br-living.png'); }
+    .property-image:nth-child(2) { background-image: url('https://video-hosting-img2cal.web.app/2br-kitchen.png'); }
+    .property-image:nth-child(3) { background-image: url('https://video-hosting-img2cal.web.app/2br-dining.png'); }
+    .property-image:nth-child(4) { background-image: url('https://video-hosting-img2cal.web.app/2br-bath.png'); }
 
     .property-details{
       font-size:12px;
       line-height:1.4;
-      /* background:#f3f4f6; */
       background: #f8f9fa;
       padding:10px;
       border-radius:10px;
@@ -283,16 +283,127 @@
     @keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 
     /* Responsive */
-    @media(max-width:980px){
-      .hero-grid{grid-template-columns:1fr;gap:60px;text-align:center;}
-      .hero-text h1{font-size:48px;}
-      .phone-wrapper{justify-content:center;}
+    /* ---------- MOBILE OPTIMIZATION ---------- */
+    @media (max-width: 768px) {
+    body {
+        font-size: 16px;
+        overflow-x: hidden;
     }
-    @media(max-width:640px){
-      .hero-text h1{font-size:36px;}
-      .hero-text p{font-size:18px;}
-      .phone{width:320px;height:650px;}
+
+    .hero {
+        flex-direction: column;
+        padding: 80px 20px 0px;
+        text-align: center;
+        min-height: auto;
     }
+
+    .hero-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 48px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+        line-height: 1.25;
+        font-weight: 800;
+        max-width: 90%;
+        margin: 0 auto 16px;
+        background: linear-gradient(135deg, #ffffff 0%, #c7b8ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #d1d5db;
+        max-width: 90%;
+        margin: 0 auto 28px;
+    }
+
+    .cta-btn {
+        padding: 14px 38px;
+        font-size: 16px;
+        border-radius: 40px;
+        box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+    }
+
+    /* Phone demo adjustments */
+    .phone-wrapper {
+        justify-content: center;
+        transform: scale(0.85);
+        transform-origin: top center;
+    }
+
+    .phone {
+        width: 320px;
+        height: 640px;
+        border-radius: 32px;
+        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .app-header {
+        height: 42px;
+    }
+
+    .app-title {
+        font-size: 16px;
+    }
+
+    .demo-content {
+        padding: 16px;
+    }
+
+    .property-upload {
+        padding: 12px;
+    }
+
+    .upload-title {
+        font-size: 14px;
+    }
+
+    .property-details {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .step-message {
+        font-size: 13px;
+    }
+
+    .step-action {
+        font-size: 12px;
+    }
+
+    .results-summary {
+        padding: 14px;
+    }
+
+    .results-title {
+        font-size: 16px;
+    }
+
+    .stat-number {
+        font-size: 18px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    /* Reduce top padding when phone demo shows below */
+    .hero-text {
+        margin-top: 30px;
+    }
+
+    header {
+        background: rgba(15, 15, 35, 0.98);
+        backdrop-filter: blur(16px);
+    }
+    }
+
   </style>
 </head>
 <body>
@@ -307,10 +418,8 @@
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-text">
-      <!-- <h1>Fill Vacancies in Hours, Not Weeks</h1> -->
-      <h1>The AI Teammate Powering the Future of Leasing Operations</h1>
-      <!-- <p>Varian automates your entire leasing process – from listing to lease signing – so you save time, cut costs, and grow your portfolio.</p> -->
-      <p>VarianAI automates your entire leasing process from listing to lease signing so you can focus on growing your portfolio</p>
+      <h1>Your AI Teammate for Leasing Operations</h1>
+      <p>AI agent that autonomously runs your leasing operations - handling listings, tenant screening, scheduling tours and lease signing</p>
       <a href="https://tally.so/r/wMBlRX" class="cta-btn">Get Access</a>
     </div>
 
@@ -348,9 +457,18 @@
   </div>
 </section>
 
-<script>
-const stepsContainer=document.getElementById('workflowSteps');
-const demoSteps=[
+<!-- <script>
+/*
+  Scrolling fix:
+  - On mobile (<=768px) we avoid scrolling the page. We only scroll the demo's internal .demo-content container.
+  - If the user scrolls the page manually, we stop auto-scrolling page-level behavior permanently.
+  - For message/chat additions we use container.scrollTop = scrollHeight to prevent page jumps.
+*/
+
+const stepsContainer = document.getElementById('workflowSteps');
+const demoContent = document.querySelector('.demo-content');
+
+const demoSteps = [
  {time:"2:15 PM",icon:"🤖",message:"Varian analyzing your property details",action:"Generating professional listing description...",delay:500},
  {time:"2:16 PM",icon:"💰",message:"Market analysis complete – optimal rent: $2,750/month",action:"15% higher than your estimate based on recent comps",delay:1000},
  {time:"2:17 PM",icon:"🌐",message:"Publishing to 8 rental platforms simultaneously",action:"",delay:1500,showPlatforms:true},
@@ -363,8 +481,8 @@ const demoSteps=[
        {type:"agent",text:"How about Saturday at 3 PM? I'll send you the address and details."},
        {type:"user",text:"That works perfectly! See you Saturday."}
       ]}},
- {time:"2:25 PM",icon:"📅",message:"Tour scheduled with Emily for Saturday 3 PM",action:"Background check: 780 credit score, $95k income ✅",delay:1500},
- {time:"Saturday 3 PM",icon:"🏠",message:"Tour completed – Emily wants to apply immediately",action:"Digital application sent and processing...",delay:2000,showChat:{
+ {time:"2:25 PM",icon:"📅",message:"Tour scheduled – Saturday 3 PM",action:"Background check: 780 credit score, $95k income ✅",delay:1500},
+ {time:"Saturday 3 PM",icon:"🏠",message:"Tour completed – Emily wants to apply",action:"Digital application sent and processing...",delay:2000,showChat:{
       title:"Application Status",
       messages:[
        {type:"user",text:"I love it! How do I apply right now?"},
@@ -376,21 +494,52 @@ const demoSteps=[
  {time:"Saturday 7:05 PM",icon:"🎯",message:"Property successfully leased",action:"Total time: 4 days vs 28 days industry average",delay:1500,showResults:true}
 ];
 
+let current = 0;
+let userInteractedWithPage = false; // if user scrolls the page manually, we stop page-level auto-scrolling
+
+// If user scrolls the page, mark interaction
+let pageScrollTimeout;
+window.addEventListener('scroll', () => {
+  userInteractedWithPage = true;
+  // keep this flagged for the session; optionally we could reset after long idle but better to keep it true
+  // throttle
+  clearTimeout(pageScrollTimeout);
+  pageScrollTimeout = setTimeout(() => {}, 200);
+}, {passive:true});
+
+// utility: isMobileViewport
+function isMobileViewport(){
+  return window.innerWidth <= 768;
+}
+
+// Append a step but do NOT force page scroll on mobile or if user has scrolled
 function addStep(step){
-  const el=document.createElement('div');
-  el.className='workflow-step';
-  el.innerHTML=`<div class="step-icon">${step.icon}</div>
+  const el = document.createElement('div');
+  el.className = 'workflow-step';
+  el.innerHTML = `<div class="step-icon">${step.icon}</div>
       <div class="step-content">
         <div class="step-time">${step.time}</div>
         <div class="step-message">${step.message}</div>
-        <div class="step-action">${step.action||''}</div>
+        <div class="step-action">${step.action || ''}</div>
       </div>`;
   stepsContainer.appendChild(el);
-  el.scrollIntoView({behavior:'smooth',block:'end'});
+
+  // SCROLL BEHAVIOR:
+  // - Desktop and user hasn't interacted: keep the older behavior of scrolling step into view on page.
+  // - Mobile or user has scrolled: only scroll the internal demo container so the page doesn't move.
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    // desktop: scroll page to show the latest step
+    // use block:'nearest' to reduce aggressive jumping
+    try { el.scrollIntoView({behavior:'smooth', block:'nearest', inline:'nearest'}); } catch(e){}
+  } else {
+    // mobile or user interacted: only scroll demo content area
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
 }
+
 function showPlatforms(){
-  const el=document.createElement('div');
-  el.innerHTML=`<div class="platforms-grid">
+  const el = document.createElement('div');
+  el.innerHTML = `<div class="platforms-grid">
       <div class="platform-item">Zillow</div>
       <div class="platform-item">Apartments.com</div>
       <div class="platform-item">Craigslist</div>
@@ -401,31 +550,62 @@ function showPlatforms(){
       <div class="platform-item">StreetEasy</div>
     </div>`;
   stepsContainer.appendChild(el);
+
+  // internal container scrolling
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { el.scrollIntoView({behavior:'smooth', block:'nearest'}); } catch(e){}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
 }
+
 function showChat(chat){
-  const wrapper=document.createElement('div');
-  wrapper.className='chat-interface';
-  wrapper.innerHTML=`<div class="chat-header">${chat.title}</div><div class="chat-messages"></div>`;
-  const msgBox=wrapper.querySelector('.chat-messages');
+  const wrapper = document.createElement('div');
+  wrapper.className = 'chat-interface';
+  wrapper.innerHTML = `<div class="chat-header">${chat.title}</div><div class="chat-messages"></div>`;
+  const msgBox = wrapper.querySelector('.chat-messages');
   stepsContainer.appendChild(wrapper);
-  let i=0;
-  const addMsg=()=>{
-    if(i>=chat.messages.length) return;
-    const m=chat.messages[i];
-    const mEl=document.createElement('div');
-    mEl.className='message '+m.type;
-    mEl.innerHTML=`<div class="message-bubble">${m.text}</div>`;
+
+  // ensure the phone's demo content scroll keeps the chat area visible
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { wrapper.scrollIntoView({behavior:'smooth', block:'nearest'}); } catch(e){}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
+
+  let i = 0;
+  const addMsg = () => {
+    if (i >= chat.messages.length) return;
+    const m = chat.messages[i];
+    const mEl = document.createElement('div');
+    mEl.className = 'message ' + m.type;
+    mEl.innerHTML = `<div class="message-bubble">${m.text}</div>`;
     msgBox.appendChild(mEl);
-    mEl.scrollIntoView({behavior:'smooth'});
+
+    // Instead of scrolling the whole page, only scroll the message container and the demo-content.
+    try {
+      // scroll within chat messages
+      msgBox.scrollTop = msgBox.scrollHeight;
+      // scroll demo content to ensure the chat box is visible
+      if (!isMobileViewport() && !userInteractedWithPage) {
+        // desktop: still allow the page-level scroll to reveal it
+        wrapper.scrollIntoView({behavior:'smooth', block:'nearest'});
+      } else {
+        // mobile: internal scroll only
+        demoContent.scrollTop = demoContent.scrollHeight;
+      }
+    } catch (e) {}
+
     i++;
-    setTimeout(addMsg,2000);
+    setTimeout(addMsg, 2000);
   };
-  setTimeout(addMsg,600);
+  setTimeout(addMsg, 600);
 }
+
 function showResults(){
-  const el=document.createElement('div');
-  el.className='results-summary';
-  el.innerHTML=`<div class="results-title">Property Leased Successfully!</div>
+  const el = document.createElement('div');
+  el.className = 'results-summary';
+  el.innerHTML = `<div class="results-title">Property Leased Successfully!</div>
     <div class="results-stats">
       <div><div class="stat-number">4</div><div class="stat-label">Days to Lease</div></div>
       <div><div class="stat-number">$2,100</div><div class="stat-label">Additional Revenue</div></div>
@@ -433,30 +613,247 @@ function showResults(){
       <div><div class="stat-number">A+</div><div class="stat-label">Tenant Quality</div></div>
     </div>`;
   stepsContainer.appendChild(el);
-  el.scrollIntoView({behavior:'smooth'});
+
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { el.scrollIntoView({behavior:'smooth', block:'nearest'}); } catch(e) {}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
 }
 
-let current=0;
 function runDemo(){
-  if(current>=demoSteps.length){
-    setTimeout(()=>{stepsContainer.innerHTML='';current=0;runDemo();},5000);
+  if (current >= demoSteps.length) {
+    // restart after a pause - reset steps but preserve that the user may have scrolled
+    setTimeout(()=>{
+      stepsContainer.innerHTML = '';
+      current = 0;
+      // only restart if user did not scroll away from page header; if they interacted, do not auto restart for a while
+      if (!userInteractedWithPage) runDemo();
+    }, 5000);
     return;
   }
-  const step=demoSteps[current];
+
+  const step = demoSteps[current];
   setTimeout(()=>{
     addStep(step);
-    if(step.showPlatforms) setTimeout(showPlatforms,700);
-    if(step.showChat) setTimeout(()=>showChat(step.showChat),1000);
-    if(step.showResults) setTimeout(showResults,1500);
-    let extra=step.delay;
-    if(step.showChat) extra+=step.showChat.messages.length*2000+1000;
-    if(step.showResults) extra+=2000;
+    if (step.showPlatforms) setTimeout(showPlatforms, 700);
+    if (step.showChat) setTimeout(()=>showChat(step.showChat), 1000);
+    if (step.showResults) setTimeout(showResults, 1500);
+
+    let extra = step.delay;
+    if (step.showChat) extra += step.showChat.messages.length * 2000 + 1000;
+    if (step.showResults) extra += 2000;
     current++;
-    setTimeout(runDemo,extra);
-  },step.delay);
+    setTimeout(runDemo, extra);
+  }, step.delay);
 }
-window.addEventListener('load',()=>{runDemo();});
+
+// Start demo when loaded
+window.addEventListener('load', ()=>{ runDemo(); });
+
+// If window resizes across the breakpoint, ensure internal scrolling is kept stable
+let resizeTimeout;
+window.addEventListener('resize', ()=>{
+  clearTimeout(resizeTimeout);
+  resizeTimeout = setTimeout(()=>{
+    // if on mobile, keep demo content scrolled to bottom
+    if (isMobileViewport()) demoContent.scrollTop = demoContent.scrollHeight;
+  }, 150);
+});
+</script> -->
+
+<script>
+/* Updated demo script with reliable looping */
+
+const stepsContainer = document.getElementById('workflowSteps');
+const demoContent = document.querySelector('.demo-content');
+
+const demoSteps = [
+  {time:"2:15 PM",icon:"🤖",message:"Varian analyzing your property details",action:"Generating professional listing description...",delay:500},
+  {time:"2:16 PM",icon:"💰",message:"Market analysis complete – optimal rent: $2,750/month",action:"15% higher than your estimate based on recent comps",delay:1000},
+  {time:"2:17 PM",icon:"🌐",message:"Publishing to 8 rental platforms simultaneously",action:"",delay:1500,showPlatforms:true},
+  {time:"2:19 PM",icon:"📱",message:"First inquiry received from Emily R.",action:"Screening prospect automatically...",delay:2000,showChat:{
+      title:"Emily R. – Qualified Lead",
+      messages:[
+       {type:"user",text:"Hi! Is the 2BR on Oak Street still available?"},
+       {type:"agent",text:"Hi Emily! Yes, it's available for $2,750/month. You meet our income requirements."},
+       {type:"user",text:"Great! When can I see it?"},
+       {type:"agent",text:"How about Saturday at 3 PM? I'll send you the address and details."},
+       {type:"user",text:"That works perfectly! See you Saturday."}
+      ]}},
+  {time:"2:25 PM",icon:"📅",message:"Tour scheduled – Saturday 3 PM",action:"Background check: 780 credit score, $95k income ✅",delay:1500},
+  {time:"Saturday 3 PM",icon:"🏠",message:"Tour completed – Emily wants to apply",action:"Digital application sent and processing...",delay:2000,showChat:{
+      title:"Application Status",
+      messages:[
+       {type:"user",text:"I love it! How do I apply right now?"},
+       {type:"agent",text:"Great! I've sent you a secure application link. It takes 3 minutes to complete."},
+       {type:"agent",text:"Application received and approved! Preparing lease documents…"},
+       {type:"agent",text:"📄Lease_Unit4B_Emily_R.pdf sent via DocuSign. Please review and sign."}
+      ]}},
+  {time:"Saturday 7 PM",icon:"✅",message:"Lease signed digitally by Emily R.",action:"First month rent + deposit collected: $5,500",delay:2000},
+  {time:"Saturday 7:05 PM",icon:"🎯",message:"Property successfully leased",action:"Total time: 4 days vs 28 days industry average",delay:1500,showResults:true}
+];
+
+let current = 0;
+let userInteractedWithPage = false; // set true if user scrolls the page manually
+
+// Detect user scrolling of the page; once they scroll we stop page-level auto jumps
+window.addEventListener('scroll', () => {
+  userInteractedWithPage = true;
+}, {passive: true});
+
+function isMobileViewport() {
+  return window.innerWidth <= 768;
+}
+
+function addStep(step){
+  const el = document.createElement('div');
+  el.className = 'workflow-step';
+  el.innerHTML = `<div class="step-icon">${step.icon}</div>
+      <div class="step-content">
+        <div class="step-time">${step.time}</div>
+        <div class="step-message">${step.message}</div>
+        <div class="step-action">${step.action || ''}</div>
+      </div>`;
+  stepsContainer.appendChild(el);
+
+  // Scrolling strategy:
+  // - Desktop and user hasn't manually scrolled the page -> allow page-level smooth reveal
+  // - Mobile or user has scrolled -> only scroll the demo internal container
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
+}
+
+function showPlatforms(){
+  const el = document.createElement('div');
+  el.innerHTML = `<div class="platforms-grid">
+      <div class="platform-item">Zillow</div>
+      <div class="platform-item">Apartments.com</div>
+      <div class="platform-item">Craigslist</div>
+      <div class="platform-item">Facebook</div>
+      <div class="platform-item">Rent.com</div>
+      <div class="platform-item">Trulia</div>
+      <div class="platform-item">HotPads</div>
+      <div class="platform-item">StreetEasy</div>
+    </div>`;
+  stepsContainer.appendChild(el);
+
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
+}
+
+function showChat(chat){
+  const wrapper = document.createElement('div');
+  wrapper.className = 'chat-interface';
+  wrapper.innerHTML = `<div class="chat-header">${chat.title}</div><div class="chat-messages"></div>`;
+  const msgBox = wrapper.querySelector('.chat-messages');
+  stepsContainer.appendChild(wrapper);
+
+  // ensure visibility
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { wrapper.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
+
+  let i = 0;
+  const addMsg = () => {
+    if (i >= chat.messages.length) return;
+    const m = chat.messages[i];
+    const mEl = document.createElement('div');
+    mEl.className = 'message ' + m.type;
+    mEl.innerHTML = `<div class="message-bubble">${m.text}</div>`;
+    msgBox.appendChild(mEl);
+
+    // scroll the chat messages area and the demo container only. Avoid page jumps.
+    try { msgBox.scrollTop = msgBox.scrollHeight; } catch(e) {}
+    if (!isMobileViewport() && !userInteractedWithPage) {
+      try { wrapper.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+    } else {
+      demoContent.scrollTop = demoContent.scrollHeight;
+    }
+
+    i++;
+    setTimeout(addMsg, 2000);
+  };
+  setTimeout(addMsg, 600);
+}
+
+function showResults(){
+  const el = document.createElement('div');
+  el.className = 'results-summary';
+  el.innerHTML = `<div class="results-title">Property Leased Successfully!</div>
+    <div class="results-stats">
+      <div><div class="stat-number">4</div><div class="stat-label">Days to Lease</div></div>
+      <div><div class="stat-number">$2,100</div><div class="stat-label">Additional Revenue</div></div>
+      <div><div class="stat-number">95%</div><div class="stat-label">Time Saved</div></div>
+      <div><div class="stat-number">A+</div><div class="stat-label">Tenant Quality</div></div>
+    </div>`;
+  stepsContainer.appendChild(el);
+
+  if (!isMobileViewport() && !userInteractedWithPage) {
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+  } else {
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }
+}
+
+/* MAIN demo runner: reliable looping */
+function runDemo(){
+  if (current >= demoSteps.length) {
+    // End of demo -> reset the phone demo and reliably restart after a short pause
+    setTimeout(()=>{
+      // clear steps and reset visual scroll to top of demo
+      stepsContainer.innerHTML = '';
+      demoContent.scrollTop = 0;
+
+      // reset index and restart the demo loop
+      current = 0;
+
+      // small delay to make the loop visible as a restart
+      setTimeout(runDemo, 1200);
+    }, 1800); // pause before clearing so final state is visible briefly
+    return;
+  }
+
+  const step = demoSteps[current];
+
+  // We schedule the addition based on the step.delay to preserve your pacing
+  setTimeout(()=>{
+    addStep(step);
+    if (step.showPlatforms) setTimeout(showPlatforms, 700);
+    if (step.showChat) setTimeout(()=>showChat(step.showChat), 1000);
+    if (step.showResults) setTimeout(showResults, 1500);
+
+    // account for chat message timing so the next step waits until chat finishes
+    let extra = step.delay;
+    if (step.showChat) extra += (step.showChat.messages.length * 2000) + 1000;
+    if (step.showResults) extra += 2000;
+
+    current++;
+    setTimeout(runDemo, extra);
+  }, step.delay);
+}
+
+// start automatically on load
+window.addEventListener('load', ()=>{ runDemo(); });
+
+// keep demoContent scrolled to bottom if user resizes while demo plays
+let resizeTimeout;
+window.addEventListener('resize', ()=>{
+  clearTimeout(resizeTimeout);
+  resizeTimeout = setTimeout(()=>{
+    demoContent.scrollTop = demoContent.scrollHeight;
+  }, 150);
+});
 </script>
+
 
 </body>
 </html>
